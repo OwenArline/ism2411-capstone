@@ -1,5 +1,9 @@
 # ISM2411 Capstone — Small-Business Loan Portfolio Analysis
 
+## Video Presentation
+
+[![Watch My Capstone Presentation](https://img.youtube.com/vi/GwCJXWKnyrY/0.jpg)](https://youtu.be/GwCJXWKnyrY)
+
 **Name:** Owen Arline
 
 ## Project Overview
